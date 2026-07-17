@@ -1,0 +1,13 @@
+.DS_Store
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.xdv
+__pycache__/
+.pytest_cache/
+tmp/
+output/
+CV_Knowledge_Base_*.md
+CV_Version_Matrix_*.md
+*.pdf

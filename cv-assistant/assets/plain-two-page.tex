@@ -1,0 +1,82 @@
+% Neutral CV template authored for CV Assistant and released under MIT.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=0.78in,right=0.78in,top=0.72in,bottom=0.72in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage[default]{sourcesanspro}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\IfFontExistsTF{Noto Sans CJK SC}
+  {\setCJKmainfont{Noto Sans CJK SC}}
+  {\IfFontExistsTF{PingFang SC}
+    {\setCJKmainfont{PingFang SC}}
+    {\setCJKmainfont{FandolHei-Regular}}}
+
+\definecolor{accent}{HTML}{1D4E89}
+\definecolor{text}{HTML}{20242A}
+\color{text}
+\linespread{1.04}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{0.1em}
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}
+\titlespacing*{\section}{0pt}{0.65em}{0.15em}
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=0pt,parsep=0pt}
+
+\newcommand{\cvname}{Candidate Name}
+\newcommand{\cvtagline}{Target Role | Core Evidence | Differentiator}
+\newcommand{\cvlocation}{City, Country}
+\newcommand{\cvemail}{candidate@example.com}
+\newcommand{\cvphone}{+00 0000 000000}
+\newcommand{\cvlink}{https://example.com}
+
+\begin{document}
+
+{\Huge\bfseries\color{accent}\cvname} \vspace{0.15em}
+
+{\large\bfseries\cvtagline} \\
+\cvlocation\enspace|\enspace
+\href{mailto:\cvemail}{\cvemail}\enspace|\enspace
+\cvphone\enspace|\enspace
+\href{\cvlink}{Portfolio}
+
+\section*{Professional Summary}
+Write two or three role-specific sentences from the latest verified knowledge base.
+
+\section*{Experience}
+\textbf{Role Title}\hfill 20XX--Present \\
+\textit{Organisation, Location}
+\begin{itemize}
+  \item State the problem, exact responsibility, method and verified outcome or decision.
+  \item Preserve qualifiers and distinguish completed work from planned work.
+\end{itemize}
+
+\textbf{Earlier Role}\hfill 20XX--20XX \\
+\textit{Organisation, Location}
+\begin{itemize}
+  \item Select evidence that supports this CV version rather than repeating every experience.
+\end{itemize}
+
+\section*{Selected Projects}
+\textbf{Project name | responsibility or status}
+\begin{itemize}
+  \item Connect evidence to the target role and include a result, validation or downstream decision.
+\end{itemize}
+
+\section*{Education}
+\textbf{Degree and field}\hfill 20XX--20XX \\
+Institution, unit, result or thesis detail when relevant.
+
+\section*{Selected Outputs}
+\textbf{Output title.} Venue or status, year. \\
+\textit{Exact contribution or relevance.}
+
+\section*{Skills}
+\textbf{Domain:} evidence-backed domain knowledge.\\
+\textbf{Methods:} tools connected to real projects.\\
+\textbf{Collaboration:} communication, mentoring, delivery or stakeholder evidence.
+
+\end{document}
