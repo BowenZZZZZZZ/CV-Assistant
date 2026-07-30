@@ -2,13 +2,13 @@
 
 [中文](#中文) | [English](#english)
 
-> 从事实资料库、本人批注和版本矩阵，到多岗位简历生成与 PDF 质检。
+> 从事实资料库、岗位关键词研究和本人批注，到多岗位简历、LinkedIn/BOSS直聘资料优化与 PDF 质检。
 >
-> From an evidence-backed knowledge base and user annotations to role-specific CVs and verified PDFs.
+> From an evidence-backed knowledge base and live role-language research to role-specific CVs, recruiter-facing profiles, and verified PDFs.
 
 ## 中文
 
-CV助手是一个面向 Codex 的可复用 Skill：把散落的旧简历、项目材料和本人批注整理成带日期戳的事实资料库，再定义真正需要的岗位版本、选择合适模板、批量生成简历并完成 PDF 质检。
+CV助手是一个面向 Codex 的可复用 Skill：把散落的旧简历、项目材料和本人批注整理成带日期戳的事实资料库，主动研究相关岗位正在使用的关键词，再定义真正需要的岗位版本、选择合适模板、批量生成简历、优化 LinkedIn/BOSS直聘资料并完成 PDF 质检。
 
 它解决的不是“帮我润色一份简历”，而是建立一套可以持续维护、统一更新、按岗位输出的 CV 系统。
 
@@ -18,10 +18,12 @@ CV助手是一个面向 Codex 的可复用 Skill：把散落的旧简历、项�
 2. 建立唯一事实源 CV Knowledge Base
 3. 将冲突、缺失和不确定信息集中给本人批注
 4. 根据目标岗位的证据需求定义版本矩阵
-5. 对比模板的可读性、容量、ATS、语言支持和许可证
-6. 用户确认模板后生成不同岗位版本
-7. 编译、渲染并逐页检查最终 PDF
-8. 资料更新时只从知识库向受影响版本传播
+5. 调研当前招聘启事中的岗位名称、领域、技术平台和交付关键词
+6. 将关键词写进紧凑、可读且有事实证据的人话，而不是堆词
+7. 对比模板并生成不同岗位版本
+8. 编译、渲染并逐页检查最终 PDF
+9. 经授权后用已登录浏览器逐字段更新并验证 LinkedIn/BOSS直聘资料
+10. 资料更新时只从知识库向受影响版本传播
 
 ### 目录
 
@@ -47,11 +49,15 @@ CV助手是一个面向 Codex 的可复用 Skill：把散落的旧简历、项�
 
     用 $cv-assistant 为这些岗位选择模板并生成所有对应简历。
 
+    用 $cv-assistant 调研我目标岗位的当前关键词，并优化我的 LinkedIn 和 BOSS直聘资料。
+
 ### 设计原则
 
 - 事实优先：不把参与升级成主导，不把计划写成完成
 - 单一事实源：不在多份 CV 中手工维护相互冲突的事实
 - 版本有实质差异：不是只换标题，而是重新选择和排序证据
+- 关键词服务于证据：尽可能提高信息密度，但不用关键词堆砌牺牲可读性
+- 平台修改可回滚：先保存原文，再通过已授权会话逐字段修改和复核
 - 用户确认关键决策：尤其是事实纠错、版本拆分和模板选择
 - 模板许可证清晰：不打包来源或授权不明的第三方模板
 - PDF 必须渲染检查：文本检查不能代替版面检查
@@ -66,7 +72,7 @@ CV助手是一个面向 Codex 的可复用 Skill：把散落的旧简历、项�
 
 ## English
 
-CV Assistant is a reusable Codex skill that turns scattered resumes, project records, publications, portfolio material, and user annotations into a dated source of truth. It then defines the genuinely distinct CV variants a person needs, supports an explicit template-selection step, generates role-specific documents, and verifies the final PDFs.
+CV Assistant is a reusable Codex skill that turns scattered resumes, project records, publications, portfolio material, and user annotations into a dated source of truth. It researches current role and recruiter-search language, defines the genuinely distinct CV variants a person needs, generates role-specific documents, can update LinkedIn/BOSS直聘 through an authorized browser session, and verifies the final PDFs.
 
 The goal is not merely to polish one resume. It is to build a maintainable CV system with consistent facts, deliberate variants, and repeatable quality control.
 
@@ -76,10 +82,12 @@ The goal is not merely to polish one resume. It is to build a maintainable CV sy
 2. Build a single source of truth: the CV Knowledge Base
 3. Collect conflicts, missing facts, and uncertainties for user annotation
 4. Define a version matrix based on the evidence rewarded by target roles
-5. Compare templates for readability, capacity, ATS safety, language support, and licensing
-6. Generate distinct role-specific CVs after the user confirms the template
-7. Compile, render, and inspect every final PDF page
-8. Propagate future changes from the knowledge base only to affected variants
+5. Research current title, domain, platform, method, and deliverable keywords
+6. Integrate them into concise, evidence-bearing language rather than keyword stuffing
+7. Compare templates and generate distinct role-specific CVs
+8. Compile, render, and inspect every final PDF page
+9. When authorized, update and verify LinkedIn/BOSS直聘 fields through a logged-in browser
+10. Propagate future changes from the knowledge base only to affected variants
 
 ### Repository structure
 
@@ -105,11 +113,15 @@ Restart Codex, then invoke the skill with prompts such as:
 
     Use $cv-assistant to compare templates and generate every confirmed CV variant.
 
+    Use $cv-assistant to research current keywords for my target roles and optimize my LinkedIn and BOSS直聘 profiles.
+
 ### Design principles
 
 - Evidence first: never upgrade participation to leadership or planned work to completed work
 - One source of truth: avoid manually maintaining conflicting facts across CV files
 - Meaningful variants: reorder and select evidence instead of changing only the headline
+- Search terms serve evidence: maximize semantic density without sacrificing readability or stuffing keywords
+- Reversible profile edits: preserve the original wording, then update and verify one authorized field at a time
 - User confirmation for consequential choices, especially fact corrections, version splits, and template selection
 - Clear licensing: do not bundle third-party templates with unclear or restrictive terms
 - Rendered PDF inspection is mandatory; extracted text cannot validate layout
