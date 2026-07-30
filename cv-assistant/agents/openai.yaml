@@ -1,4 +1,4 @@
 interface:
   display_name: "CV助手"
-  short_description: "从事实资料库到多岗位简历版本的生成、排版与质检工作流"
-  default_prompt: "Use $cv-assistant to create a verified CV knowledge base, define role variants, collect my annotations, choose a template, and generate tailored CVs."
+  short_description: "调研岗位关键词，生成多版本简历并优化招聘平台资料流程"
+  default_prompt: "Use $cv-assistant to build my verified CV knowledge base, research current role keywords, generate tailored CVs, and optimize my recruiter-facing profiles."
